@@ -1,0 +1,184 @@
+Phase 1: Discrete Mathematics & Algorithmic Thinking
+
+(Est. 2.5–3 weeks)
+
+1.1. Introduction to Algorithmic Problem Solving (0.5 day)
+What is an algorithm? Abstraction, modeling, and approach strategies.
+Checkpoint:
+10 MCQs
+2 coding challenges (easy)
+1.2. Mathematical Logic & Proof Techniques (1 day)
+Induction (simple/strong), contradiction, invariants in algorithms.
+Proofs of correctness (loop invariants, edge cases).
+Checkpoint:
+10 MCQs
+3 coding challenges (prove/correct simple algorithms)
+Q&A
+1.3. Sets, Relations, and Functions (1 day)
+Mapping problems to sets, relations (equivalence, partial order), functions.
+Application: modeling with sets/relations, function inverses.
+Checkpoint:
+10 MCQs
+4 coding problems (set operations, function properties, relation validation, equivalence classes)
+Q&A
+1.4. Counting, Combinatorics, and Pigeonhole Principle (1 day)
+Basic counting, permutations/combinations, pigeonhole principle applications in algorithms.
+Checkpoint:
+10 MCQs
+4 coding problems (counting, combinatorics, constructive pigeonhole)
+Q&A
+1.5. Recursion, Recurrences, and Recursive Thinking (1.5 days)
+Recursion principles, solving recurrences, recursion trees, practical recursive modeling.
+Checkpoint:
+10 MCQs
+5 coding problems (recursive algorithms, recurrence analysis, tree recursion)
+Q&A
+1.6. Graph Theory Fundamentals (1.5 days)
+Graph types, representation, basic properties, modeling real problems as graphs.
+Checkpoint:
+10 MCQs
+5 coding problems (graph representation, traversals, basic graph modeling)
+Q&A
+1.7. Number Theory for Algorithms (1 day)
+GCD/LCM, modular arithmetic, primality, theorems in algorithmic contexts.
+Checkpoint:
+10 MCQs
+4 coding problems (modular arithmetic, GCD/LCM, primes)
+Q&A
+1.8. Algorithm Construction Patterns (1.5 days)
+Greedy, optimal substructure, dynamic programming, backtracking—how to identify and prove suitability.
+Checkpoint:
+10 MCQs
+5 coding problems (1 each: greedy, DP, backtracking, model-proof-implement, hybrid)
+Q&A
+1.9. From Problem to Algorithm: Step-by-Step Inventing (2 days)
+Start with a “black box”/real-world problem, model, invent, prove, and implement (multiple short problems).
+Checkpoint:
+10 MCQs
+4 in-depth coding problems (full invention pipeline)
+Q&A
+1.10. Complexity Analysis & Asymptotic Notation (1 day)
+Big O/Ω/Θ, best/worst/average case, practical analysis, Go-specific performance tips.
+Checkpoint:
+10 MCQs
+4 coding/analysis problems (analyze + optimize)
+Q&A
+1.11. Invention Challenges & Practice (Ongoing / Integrated)
+Integrate throughout, final capstone in Phase 1 (half-day review + 1 capstone problem).
+Checkpoint:
+10 MCQs (covering Phase 1)
+2 capstone coding problems
+
+Phase 2: Data Structures — Core to Advanced
+
+(3 weeks; intensive, but fast-paced for a strong programmer)
+
+2.1. Arrays, Slices, and Strings (0.5 day)
+Slicing, resizing, pitfalls (Go idioms)
+String manipulation, runes, Unicode
+Checkpoint: 10 MCQ, 3 coding problems
+2.2. Linked Lists (0.5 day)
+Singly, doubly, circular, skip lists (overview)
+Application: LRU cache, fast search
+Checkpoint: 10 MCQ, 3 coding problems
+2.3. Stacks and Queues (0.5 day)
+Implementations, monotonic stack/queue
+Application: parsing, sliding window, expression evaluation
+Checkpoint: 10 MCQ, 4 coding problems
+2.4. Hash Tables, Sets, and Maps (1 day)
+Hashing fundamentals, open addressing, chaining, custom hashers in Go
+Frequency maps, multi-maps
+Ordered maps (if needed)
+Checkpoint: 10 MCQ, 4 coding problems
+2.5. Heaps and Priority Queues (1 day)
+Binary, d-ary, min/max, heapq in Go
+Applications: scheduling, running median, heap-based graph algorithms
+Indexed heap (priority queue with updates)
+Checkpoint: 10 MCQ, 4 coding problems
+2.6. Trees — Basics (1 day)
+Binary trees, traversal (pre/in/post/level), threaded trees
+Expression trees, parsing, recursion on trees
+Checkpoint: 10 MCQ, 4 coding problems
+2.7. Binary Search Trees (BST) (1 day)
+BST basics, insert/delete, balancing overview
+Successor/predecessor, order statistics
+Checkpoint: 10 MCQ, 4 coding problems
+2.8. Self-Balancing BSTs (1 day)
+AVL, Red-Black, Treap (overview, key operations, when to use)
+Applications: range queries, order statistics, interval trees
+Checkpoint: 10 MCQ, 4 coding problems
+2.9. Trie (Prefix Tree) and Variants (1 day)
+Basic trie, compressed trie, ternary search trie, suffix trie overview
+Applications: autocomplete, dictionary, substring search
+Checkpoint: 10 MCQ, 5 coding problems (including word search, longest prefix, etc.)
+2.10. Disjoint Set (Union-Find) (0.5 day)
+Union by rank, path compression
+Applications: Kruskal’s, connectivity, dynamic connectivity
+Checkpoint: 10 MCQ, 3 coding problems
+2.11. Segment Tree (1 day)
+Construction, range queries/updates (sum, min/max, gcd, etc.)
+Lazy propagation, applications in CP/interviews
+Checkpoint: 10 MCQ, 5 coding problems
+2.12. Binary Indexed Tree (Fenwick Tree) (0.5 day)
+Construction, prefix queries, range updates, applications vs segment tree
+Checkpoint: 10 MCQ, 3 coding problems
+2.13. Advanced/Spatial Data Structures (1–2 days, pick as per goals)
+Interval tree, Range tree, KD-tree (spatial search, 2D/3D queries)
+Suffix array/tree (deeper for string algorithms)
+Bloom filter, LRU cache, Order-statistics tree
+Checkpoint: 10 MCQ, 3–4 coding problems per structure
+2.14. Specialized/Hybrid Data Structures (0.5 day)
+Deque, circular buffer, rope (for large strings), skip lists (deeper), etc.
+Checkpoint: 10 MCQ, 3 coding problems
+2.15 Bit Manipulation
+2.16. Capstone: Data Structures Synthesis Problems (1 day)
+Choose/create/optimize data structure for a custom problem
+Checkpoint: 10 MCQ, 2 capstone problems (mix of hybrid & advanced structures)
+Phase 3: Algorithmic Paradigms & Practical Algorithms
+
+(3 weeks; with deep dive, but assuming strong DS background)
+
+3.1. Sorting Algorithms (see previous outline, 1 day)
+3.2. Searching Algorithms (1 day)
+3.3. Divide & Conquer (1 day)
+3.4. Greedy Algorithms (1 day)
+3.5. Dynamic Programming (incl. DP on trees, bitmask, etc.) (2 days)
+3.6. Backtracking/Constraint Satisfaction (1 day)
+3.7. Graph Algorithms (2 days; cover all standard + advanced: topo, SCC, MST, flow, etc.)
+3.8. String Algorithms (1.5 days; deep, with advanced structures)
+3.9. Geometry, Number Theory, and Others (1–2 days)
+3.10. Design Patterns & Synthesis (1 day; sliding window, meet in the middle, etc.)
+3.11. Practical Coding in Go (ongoing + 0.5 day focused)
+Each topic with MCQs, coding, Q&A.
+Phase 4: Advanced Synthesis & Real-World Problem Solving
+
+(Est. 1–1.5 weeks, flexible based on practice)
+
+3.1. Hybrid Algorithms & Innovation (1 day)
+Combination of DP+greedy, graph+DP, etc.
+Checkpoint:
+10 MCQs
+4 mixed-technique problems
+Q&A
+3.2. Open-Ended and Unstructured Problem Solving (2 days)
+Real-world style, minimal hints, large problem statements.
+Checkpoint:
+10 MCQs
+3 big synthesis coding problems
+Q&A
+3.3. Research, System Design, and Integration (1–2 days)
+Reading papers, system constraints, scaling, concurrency (Go routines).
+Checkpoint:
+10 MCQs
+2–3 integration/capstone problems
+Q&A
+3.4. Mock Interviews & Capstone Challenges (1–2 days, ongoing)
+Whiteboard rounds, code review, debugging, peer explanation.
+Checkpoint:
+10 MCQs
+2–3 capstone “project” problems
+Course Completion & Mastery Assessment
+
+Final cumulative MCQ test (50 Qs)
+3–5 “anything goes” problems (randomly selected, solve & explain)
+1 oral/written “How would you invent X” explanation
